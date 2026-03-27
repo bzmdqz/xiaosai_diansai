@@ -1,0 +1,4 @@
+# CMake generation dependency list for this directory.
+D:/Project/stm32/xiaosai_diansai/cmake/stm32cubemx/CMakeLists.txt
+D:/Software/STM32CubeCLT_1.18.0/CMake/share/cmake-3.28/Modules/CMakeASMInformation.cmake
+D:/Software/STM32CubeCLT_1.18.0/CMake/share/cmake-3.28/Modules/Compiler/MSVC-ASM.cmake

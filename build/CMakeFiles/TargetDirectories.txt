@@ -1,0 +1,5 @@
+D:/Project/stm32/xiaosai_diansai/build/CMakeFiles/xunjixiaoche.dir
+D:/Project/stm32/xiaosai_diansai/build/CMakeFiles/ALL_BUILD.dir
+D:/Project/stm32/xiaosai_diansai/build/CMakeFiles/ZERO_CHECK.dir
+D:/Project/stm32/xiaosai_diansai/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir
+D:/Project/stm32/xiaosai_diansai/build/cmake/stm32cubemx/CMakeFiles/FreeRTOS.dir

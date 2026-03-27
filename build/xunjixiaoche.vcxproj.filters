@@ -1,0 +1,146 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="D:\Project\stm32\xiaosai_diansai\Core\Src\main.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Project\stm32\xiaosai_diansai\Core\Src\gpio.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Project\stm32\xiaosai_diansai\Core\Src\freertos.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Project\stm32\xiaosai_diansai\Core\Src\dma.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Project\stm32\xiaosai_diansai\Core\Src\i2c.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Project\stm32\xiaosai_diansai\Core\Src\tim.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Project\stm32\xiaosai_diansai\Core\Src\usart.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Project\stm32\xiaosai_diansai\Core\Src\stm32f1xx_it.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Project\stm32\xiaosai_diansai\Core\Src\stm32f1xx_hal_msp.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Project\stm32\xiaosai_diansai\Core\Src\stm32f1xx_hal_timebase_tim.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Project\stm32\xiaosai_diansai\Core\Src\sysmem.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Project\stm32\xiaosai_diansai\Core\Src\syscalls.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="D:\Project\stm32\xiaosai_diansai\bsp\dwt\bsp_dwt.c">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="D:\Project\stm32\xiaosai_diansai\bsp\dwt\bsp_dwt.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="D:\Project\stm32\xiaosai_diansai\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="D:\Project\stm32\xiaosai_diansai\startup_stm32f103xb.s" />
+  </ItemGroup>
+  <ItemGroup>
+    <Object Include="D:\Project\stm32\xiaosai_diansai\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\system_stm32f1xx.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Project\stm32\xiaosai_diansai\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f1xx_hal_gpio_ex.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Project\stm32\xiaosai_diansai\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f1xx_hal_tim.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Project\stm32\xiaosai_diansai\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f1xx_hal_tim_ex.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Project\stm32\xiaosai_diansai\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f1xx_hal.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Project\stm32\xiaosai_diansai\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f1xx_hal_rcc.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Project\stm32\xiaosai_diansai\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f1xx_hal_rcc_ex.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Project\stm32\xiaosai_diansai\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f1xx_hal_gpio.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Project\stm32\xiaosai_diansai\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f1xx_hal_dma.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Project\stm32\xiaosai_diansai\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f1xx_hal_cortex.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Project\stm32\xiaosai_diansai\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f1xx_hal_pwr.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Project\stm32\xiaosai_diansai\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f1xx_hal_flash.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Project\stm32\xiaosai_diansai\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f1xx_hal_flash_ex.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Project\stm32\xiaosai_diansai\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f1xx_hal_exti.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Project\stm32\xiaosai_diansai\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f1xx_hal_i2c.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Project\stm32\xiaosai_diansai\build\cmake\stm32cubemx\STM32_Drivers.dir\$(Configuration)\stm32f1xx_hal_uart.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Project\stm32\xiaosai_diansai\build\cmake\stm32cubemx\FreeRTOS.dir\$(Configuration)\croutine.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Project\stm32\xiaosai_diansai\build\cmake\stm32cubemx\FreeRTOS.dir\$(Configuration)\event_groups.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Project\stm32\xiaosai_diansai\build\cmake\stm32cubemx\FreeRTOS.dir\$(Configuration)\list.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Project\stm32\xiaosai_diansai\build\cmake\stm32cubemx\FreeRTOS.dir\$(Configuration)\queue.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Project\stm32\xiaosai_diansai\build\cmake\stm32cubemx\FreeRTOS.dir\$(Configuration)\stream_buffer.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Project\stm32\xiaosai_diansai\build\cmake\stm32cubemx\FreeRTOS.dir\$(Configuration)\tasks.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Project\stm32\xiaosai_diansai\build\cmake\stm32cubemx\FreeRTOS.dir\$(Configuration)\timers.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Project\stm32\xiaosai_diansai\build\cmake\stm32cubemx\FreeRTOS.dir\$(Configuration)\cmsis_os.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Project\stm32\xiaosai_diansai\build\cmake\stm32cubemx\FreeRTOS.dir\$(Configuration)\heap_4.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+    <Object Include="D:\Project\stm32\xiaosai_diansai\build\cmake\stm32cubemx\FreeRTOS.dir\$(Configuration)\port.obj">
+      <Filter>Object Libraries</Filter>
+    </Object>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{A198CCB0-BAA5-396E-A8B5-12B4D0871827}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Object Libraries">
+      <UniqueIdentifier>{13F7E7B4-8C9A-30E5-9D26-4616E950A929}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{B4FCBDBA-A457-35BD-A637-825F5217753A}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
